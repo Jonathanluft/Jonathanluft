@@ -59,21 +59,3 @@ Minhas soft skills incluem:
 
 <br>
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=Jonathanluft&show_icons=true&theme=tokyonight&include_all_commits=true"
-        alt="GitHub Stats"
-        width="90%"
-      />
-    </td>
-    <td align="center" width="50%">
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonathanluft&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
-        alt="Top Langs"
-        width="90%"
-      />
-    </td>
-  </tr>
-</table>
