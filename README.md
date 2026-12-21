@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jonathan-luft/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jonathan.w.luft@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Jonathanluft&color=7EE787&style=for-the-badge&label=PROFILE%20VIEWS" alt="Profile views" />
 </p>
 
 ## About me
