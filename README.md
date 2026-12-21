@@ -1,61 +1,28 @@
-# 👩🏻‍💻 Jonathan Luft
+# 👨🏻‍💻 Jonathan Luft
 
-**`Ciência de dados e Machine learning`**
+**`Desenvolvedor Backend | Node.js · TypeScript · Prisma · Redis · Docker · Git`**
 
-Estou em formação em Inteligência Artificial pela FIAP, com foco em Machine Learning, IA Generativa e NLP. Tenho experiência com Python, SQL, Pandas, Scikit-learn e AWS (S3, EC2, SageMaker), aplicando técnicas de ciência de dados em projetos próprios. Busco oportunidades de estágio na área de dados e inteligência artificial onde eu possa aprender na prática, contribuir com soluções e crescer profissionalmente. Acredito na aprendizagem contínua, colaboração em equipe e no poder dos dados para transformar negócios. Acesse meu GitHub para conhecer alguns dos meus projetos.
+Desenvolvedor backend com foco em **Node.js** e **TypeScript**.
 
-Sou apaixonado por transformar dados em soluções reais e inteligentes. Atualmente, curso Inteligência Artificial pela FIAP, com foco em Machine Learning, IA Generativa e Processamento de Linguagem Natural (NLP). Essa formação tem me preparado para lidar com todo o ciclo de vida de projetos baseados em dados — da coleta à modelagem preditiva e implantação em ambiente de produção.
+Construo APIs usando **Prisma** para modelar e acessar o banco de dados, **Redis** para cache e filas e **Docker** para padronizar o ambiente de desenvolvimento e o deploy. Versiono tudo com **Git**.
 
-Tenho sólida base em Python, R e SQL, além de experiência com bibliotecas como Pandas, NumPy, Scikit-learn e Matplotlib. Também desenvolvo projetos com AWS (S3, EC2, SageMaker), aplicando essas tecnologias para prototipação, escalabilidade e automação de soluções.
+Sou técnico em Eletrônica pela Fundação Liberato, onde aprendi a diagnosticar falhas com método, ler documentação técnica e ter atenção aos detalhes — o que uso hoje para depurar código. Também curso Inteligência Artificial na FIAP.
 
-Possuo formação técnica em Eletrônica pela Fundação Liberato, onde desenvolvi raciocínio lógico, pensamento sistêmico e boa base em automação. 
+- Curiosidade para investigar problemas além do óbvio
+- Facilidade para explicar conceitos técnicos de forma simples
+- Colaboração e foco em entregar
 
-Minhas soft skills incluem:
-
-- Curiosidade investigativa para explorar dados 
-- Boa didática e comunicação com times multidisciplinares
-
+🔗 LinkedIn: [linkedin.com/in/jonathan-luft](https://www.linkedin.com/in/jonathan-luft/)
 📩 Contato: jonathan.w.luft@gmail.com
+
 ---
 
 <!-- 🧰 Tecnologias -->
 <p align="center">
-  <img 
-      alt="Git" 
-      title="Git"
-      width="40px" 
-      style="padding: 10px;" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" 
-  />
-  <img 
-      alt="Python" 
-      title="Python"
-      width="40px" 
-      style="padding: 10px;" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" 
-  />
-  <img 
-      alt="R" 
-      title="R"
-      width="40px" 
-      style="padding: 10px;" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" 
-  />
-  <img 
-      alt="SQL Developer" 
-      title="SQL Developer"
-      width="40px" 
-      style="padding: 10px;" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqldeveloper/sqldeveloper-original.svg" 
-  />
-  <img 
-      alt="AWS" 
-      title="AWS"
-      width="40px" 
-      style="padding: 10px;" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" 
-  />
+  <img alt="Node.js" title="Node.js" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+  <img alt="TypeScript" title="TypeScript" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+  <img alt="Redis" title="Redis" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
+  <img alt="Prisma" title="Prisma" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" />
+  <img alt="Docker" title="Docker" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+  <img alt="Git" title="Git" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 </p>
-
-<br>
-
