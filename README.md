@@ -11,16 +11,6 @@
   <a href="mailto:jonathan.w.luft@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
-## About me
-
-Backend developer focused on **Node.js** and **TypeScript**. I build APIs using **Prisma** to model and access the database, **Redis** for caching and queues, and **Docker** to standardize development environments and deployment. Everything is version-controlled with **Git**.
-
-I have a technical degree in Electronics from Fundação Liberato, where I learned to troubleshoot methodically and pay attention to detail — skills I now use to debug code. I'm also studying Artificial Intelligence at FIAP.
-
-- Curious about digging into problems beyond the obvious
-- Able to explain technical concepts in simple terms
-- Collaborative and focused on delivering
-
 ## Stack
 
 <p align="center">
