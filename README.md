@@ -39,7 +39,6 @@
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Jonathanluft&show_icons=true&show=reviews,prs_merged,discussions_started&count_private=true&bg_color=0B1020&title_color=7EE787&text_color=C9D1D9&icon_color=7EE787&border_color=30363D" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonathanluft&layout=compact&hide=jupyter%20notebook&bg_color=0B1020&title_color=7EE787&text_color=C9D1D9&icon_color=7EE787&border_color=30363D" alt="Most used languages" />
 </p>
 
 <p align="center">
