@@ -23,6 +23,18 @@
   <img src="https://img.shields.io/badge/viem-1E1E20?style=for-the-badge&logo=ethereum&logoColor=FFC517" alt="viem" />
 </p>
 
+## Featured Project
+
+<p align="center">
+  <a href="https://github.com/Fiap-Group/FASE-7-Cora-o-Sob-Controle-Previs-o-de-Crises-com-IA">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fiap-Group&repo=FASE-7-Cora-o-Sob-Controle-Previs-o-de-Crises-com-IA&bg_color=0B1020&title_color=7EE787&text_color=C9D1D9&icon_color=7EE787&border_color=30363D&description_lines_count=3" alt="CardioIA repository" />
+  </a>
+</p>
+
+<p align="center">
+  <b>CardioIA (FIAP × DASA)</b>: cardiac crisis prediction with AI. FastAPI backend with a PyTorch risk model, a multi-agent system and RAG, consumed by Expo mobile and web apps, plus an ESP32 IoT sensor sending data over MQTT.
+</p>
+
 ## Stats
 
 <p align="center">
