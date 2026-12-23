@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=7EE787&center=true&vCenter=true&width=600&lines=Node.js+%2B+TypeScript;REST+APIs+with+Prisma;Caching+and+queues+with+Redis;Containerized+with+Docker" alt="Node.js + TypeScript · REST APIs with Prisma · Caching and queues with Redis · Containerized with Docker" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=7EE787&center=true&vCenter=true&width=600&lines=Backend+Developer+at+Kotai;Node.js+%2B+TypeScript+%2B+NestJS;Queues+with+BullMQ+and+Redis;Solidity+smart+contracts+on+EVM;On-chain+with+viem" alt="Backend Developer at Kotai · Node.js + TypeScript + NestJS · Queues with BullMQ and Redis · Solidity smart contracts on EVM · On-chain with viem" />
 </p>
 
 <p align="center">
@@ -15,7 +15,12 @@
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,ts,redis,prisma,docker,git&theme=dark" alt="Node.js, TypeScript, Redis, Prisma, Docker, Git" />
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,prisma,redis,docker,solidity,git&theme=dark" alt="Node.js, TypeScript, NestJS, Prisma, Redis, Docker, Solidity, Git" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BullMQ-E8453C?style=for-the-badge&logo=redis&logoColor=white" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/viem-1E1E20?style=for-the-badge&logo=ethereum&logoColor=FFC517" alt="viem" />
 </p>
 
 ## Stats
