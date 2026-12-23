@@ -26,8 +26,8 @@
 ## Featured Project
 
 <p align="center">
-  <a href="https://github.com/Fiap-Group/FASE-7-Cora-o-Sob-Controle-Previs-o-de-Crises-com-IA">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fiap-Group&repo=FASE-7-Cora-o-Sob-Controle-Previs-o-de-Crises-com-IA&bg_color=0B1020&title_color=7EE787&text_color=C9D1D9&icon_color=7EE787&border_color=30363D&description_lines_count=3" alt="CardioIA repository" />
+  <a href="https://github.com/Fiap-Group/cardioia-crisis-prediction">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fiap-Group&repo=cardioia-crisis-prediction&bg_color=0B1020&title_color=7EE787&text_color=C9D1D9&icon_color=7EE787&border_color=30363D&description_lines_count=3" alt="CardioIA repository" />
   </a>
 </p>
 
