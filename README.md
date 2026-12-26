@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/jonathan-luft/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jonathan.w.luft@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <a href="https://www.instagram.com/jonathanluft_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://discord.com/users/485226239276351490"><img src="https://logodownload.org/wp-content/uploads/2017/11/discord-logo-0.png" alt="Discord" /></a>
+  <a href="https://discord.com/users/485226239276351490"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 ## About
