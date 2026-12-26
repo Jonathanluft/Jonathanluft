@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=7EE787&center=true&vCenter=true&width=600&lines=Backend+Developer+at+Kotai;Node.js+%2B+TypeScript+%2B+NestJS;Queues+with+BullMQ+and+Redis;Solidity+smart+contracts+on+EVM;On-chain+with+viem" alt="Backend Developer at Kotai · Node.js + TypeScript + NestJS · Queues with BullMQ and Redis · Solidity smart contracts on EVM · On-chain with viem" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=7EE787&center=true&vCenter=true&width=640&lines=Backend+Developer+at+Kotai;Node.js+%2B+TypeScript+%2B+NestJS;On-chain+event+indexing+with+viem;Uniswap+V3+pools+on+BNB+Chain;Queues+with+BullMQ+and+Redis" alt="Backend Developer at Kotai · Node.js + TypeScript + NestJS · On-chain event indexing with viem · Uniswap V3 pools on BNB Chain · Queues with BullMQ and Redis" />
 </p>
 
 <p align="center">
@@ -11,6 +11,18 @@
   <a href="mailto:jonathan.w.luft@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <a href="https://www.instagram.com/jonathanluft_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
+
+## About
+
+Backend developer at **[Kotai](https://kotaidex.io)**, building a Web3/DeFi exchange with Node.js, TypeScript and Solidity. I want to keep solving backend problems where reliability matters: payments, queues and on-chain integrations.
+
+### What I build at Kotai
+
+- **P2P Trade event indexer**: reads the P2P Trade contract events and keeps duel listings, profiles and real-time notifications in sync with the chain (viem, BullMQ, Redis, Prisma, Socket.IO). Since launch on BNB Chain: **2,000+ events from 800+ duels**.
+- **Uniswap V3 pools**: helped deploy Kotai's pools with Hardhat and Uniswap's V3 contracts, and built the modules for pool prices and stats plus add liquidity, remove it and collect fees (v3-sdk, viem multicall). The KTI/USDT pool on BNB Chain peaked at **$50k in liquidity**.
+- **SWR caching**: Stale-While-Revalidate cache in front of the GoldRush wallet APIs (Redis, TypeScript decorator, cache warming). Wallet responses now come back **almost instantly**.
+- **Hexagonal architecture**: migrated NestJS modules to ports and adapters with Zod validation, so logic, interfaces and external APIs live in separate layers.
+- **Gas sponsorship**: in-house relayer with EIP-712 signed orders, viem, BullMQ and a KMS wallet. Users trade **without holding the network's native token**.
 
 ## Stack
 
@@ -21,6 +33,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/BullMQ-E8453C?style=for-the-badge&logo=redis&logoColor=white" alt="BullMQ" />
   <img src="https://img.shields.io/badge/viem-1E1E20?style=for-the-badge&logo=ethereum&logoColor=FFC517" alt="viem" />
+  <img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black" alt="Hardhat" />
 </p>
 
 ## Featured Project
