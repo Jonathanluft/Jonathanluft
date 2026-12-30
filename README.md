@@ -23,7 +23,7 @@ Backend developer at **[Kotai](https://kotaidex.io)**, building a Web3/DeFi exch
 - **Uniswap V3 pools**: helped deploy Kotai's pools with Hardhat and Uniswap's V3 contracts, and built the modules for pool prices and stats plus add liquidity, remove it and collect fees (v3-sdk, viem multicall). The KTI/USDT pool on BNB Chain peaked at **$50k in liquidity**.
 - **SWR caching**: Stale-While-Revalidate cache in front of the GoldRush wallet APIs (Redis, TypeScript decorator, cache warming). Wallet responses now come back **almost instantly**.
 - **Hexagonal architecture**: migrated NestJS modules to ports and adapters with Zod validation, so logic, interfaces and external APIs live in separate layers.
-- **AI translation**: coin info endpoint that translates coin descriptions on demand with Google Gemini (NestJS, MQTT, Redis). Translations are cached, and if Gemini fails or times out, users **still get the original English text**.
+- **AI translation**: coin info endpoint that translates CoinGecko coin descriptions on demand with Google Gemini (NestJS, MQTT, Redis). Translations are cached, and if Gemini fails or times out, users **still get the original English text**.
 
 ## Stack
 
